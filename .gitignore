@@ -1,0 +1,11 @@
+# Build artifacts
+build/
+bin/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
